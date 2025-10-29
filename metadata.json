@@ -1,0 +1,8 @@
+{
+  "name": "Ambidextrous AI",
+  "description": "A futuristic landing page for Ambidextrous, an AI productivity app featuring AI-powered email drafting, smart scheduling, and intelligent reminders to boost your productivity.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
